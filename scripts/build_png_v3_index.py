@@ -35,7 +35,7 @@ WXH = re.compile(r"_(\d+)x(\d+)$")
 # turns that into "the object is absent", which is exactly the silent failure
 # this whole index exists to prevent — so only a real 404 counts as absent and
 # anything else raises.
-UA = {"User-Agent": "imazen-26-index (jill@imazen.io)"}
+UA = {"User-Agent": "imazen-26-index (lilith@imazen.io)"}
 
 
 def head_ok(url):
