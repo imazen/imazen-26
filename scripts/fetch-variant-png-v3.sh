@@ -68,7 +68,7 @@ for bf in "$D"/batch-*; do
   git add png-v3 >>"$LOG" 2>&1
   cnt=$(git diff --cached --name-only | grep -c .)
   [ "$cnt" -eq 0 ] && { say "batch $batch: nothing staged"; continue; }
-  git -c user.name="Lilith River" -c user.email="jill@imazen.io" \
+  git -c user.name="Lilith River" -c user.email="lilith@imazen.io" \
       commit -q -m "feat(png-v3): renders batch $batch ($cnt files)" >>"$LOG" 2>&1
   git push -q origin variant/png-v3 >>"$LOG" 2>&1 \
     || { say "batch $batch: PUSH FAILED"; exit 3; }
